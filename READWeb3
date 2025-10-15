@@ -1,0 +1,49 @@
+# 🎯 Number Guessing Game – Smart Contract
+
+## Overview
+**Number Guessing Game** is a decentralized game built on the **FLOW blockchain**, allowing players to guess a number between 1 and 10 for a chance to instantly win a prize.  
+It features **automated prize distribution**, **no external imports**, and **no constructors**, ensuring simplicity and transparency.
+
+Players stake a fixed amount (0.01 ETH equivalent on FLOW testnet), and if their guess matches the generated number, they receive an instant on-chain payout.  
+The contract also maintains a small **house fee** to sustain the reward pool.
+
+---
+
+## 🌐 Blockchain Network
+- **Blockchain:** FLOW  
+- **Environment:** Testnet  
+
+---
+
+## 📜 Testnet Contract Information
+
+| Contract | Description | Address |
+|-----------|--------------|----------|
+| `NumberGuessingGame` | Main game contract | `0xd8b934580fcE35a11B58C6D73aDeE468a2833fa8` |
+
+---
+
+## ⚙️ How It Works
+1. Players call the `guess(uint8 number)` function with exactly `0.01 ETH` (or equivalent FLOW testnet tokens).  
+2. The contract generates a pseudo-random number (1–10).  
+3. If the guessed number matches, the contract **automatically transfers** 90% of its balance as a prize to the player.  
+4. The remaining 10% is stored as a **house fee**, which can later be withdrawn by the owner.  
+5. The first address to fund the contract becomes the **owner** (house).
+
+---
+
+## 💡 Key Features
+- 🧩 No external imports  
+- 🧱 No constructor used  
+- 🔒 Simple reentrancy protection  
+- 💸 Automated prize distribution  
+- 📊 On-chain randomness (pseudo-random, for demo/testnet use only)  
+- 🏦 Owner-controlled house-fee withdrawal  
+
+---
+
+## 🚀 Deployment Details
+This project was deployed and tested on the **FLOW Testnet**.  
+You can verify and interact with the deployed contract at:
+
+**Contract Address:**  
